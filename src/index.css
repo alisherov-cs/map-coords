@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.ant-form-item-row {
+  @apply flex-col!;
+}
+
+.ant-form-item-label {
+  @apply text-start!;
+}
+
+.ant-form-item {
+  @apply mb-10!;
+}
+
+.leaflet-control-attribution.leaflet-control {
+  @apply hidden!;
+}
